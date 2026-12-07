@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-07T10:04:10.008Z",
+  "voice_packs": [
+    {
+      "id": "37588db0-8f49-49c4-9876-84c66608d39e",
+      "name": "Ready Or Not",
+      "version": "1.0.0",
+      "download_url": "https://github.com/dregov77/GameReader/releases/download/ready-or-not/ready-or-not.zip",
+      "file_size_bytes": 121066179,
+      "checksum": "cfd9984f9be7f2e37b6a86d5131cc628ee6ce022a6a925f4a70d777d9368c00c",
+      "description": "Lektor do gry Ready Or Not wykorzystujący silnik TTS Piper z głosem pl_PL-jarvis_wg_glos-medium. Jest to poprawiona wersja 1.0.0. KONFIGURACJA W USTAWIENIACH GRY: Pełny ekran w oknie, Włączenie polskich napisów, Rozmiar napisów normalnego rozmiaru, Przezroczystość napisów w tle 100%, Prędkość przewijania napisów 50%",
+      "published_at": "07-12-2026",
+      "min_app_version": "2.0.0",
+      "tts_engine": "Piper",
+      "author": "Dregov77",
+      "locale": "pl-PL",
+      "tts_voice": "pl_PL-jarvis_wg_glos-medium",
+      "has_preset": true,
+      "has_plugin": false,
+      "cover_url": "https://raw.githubusercontent.com/dregov77/GameReader/refs/heads/main/Ready%20Or%20Not/cover.jpg"
+    }
+  ]
+}

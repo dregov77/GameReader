@@ -1,4 +1,4 @@
-# SWAT Commander – Polski lektor
+# Call of Juarez Gunslinger – Polski lektor
 
 Polski Lektor do gry Call of Juarez Gunslinger.
 Wersja paczki: 1.0.0

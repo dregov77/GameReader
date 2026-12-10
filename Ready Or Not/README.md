@@ -1,9 +1,14 @@
 # Ready or Not – Polski lektor
 
-Wersja: 1.0.0
-GameReader: 2.0.1
-Silnik TTS: Piper
-Autor: Dregov77
+Polski Lektor do gry Ready Or Not.
+Wersja paczki: 1.1.0
+Przeznaczony dla Gamereader 2.0.0
+Silnik syntezy mowy: Matcha-TTS (licencja MIT)
+Model głosowy: Matcha-TTS-PL-Edge-v2
+Autor modelu: Machinekind. Licencja modelu: CC BY-SA 4.0
+Paczka przygotowana przez Dregov77.
+Zawiera poprawki wymowy, akcentowania oraz normalizacji tekstu na potrzeby syntezy mowy.
+Data wydania 10.12.2026
 
 ## Pobieranie
 

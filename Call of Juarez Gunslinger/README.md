@@ -12,4 +12,4 @@ Data wydania paczki 10-12-2026
 
 ## Pobieranie
 
-[call-of-juarez-gunslinger.zip](https://github.com/dregov77/GameReader/releases/download/swat-commander/swat-commander.zip)
+[call-of-juarez-gunslinger.zip](https://github.com/dregov77/GameReader/releases/download/call-of-juarez-gunslinger/call-of-juarez-gunslinger.zip)

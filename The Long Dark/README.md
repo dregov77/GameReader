@@ -12,4 +12,4 @@ Data wydania paczki 21-12-2026
 
 ## Pobieranie
 
-[swat-commander.zip](https://github.com/dregov77/GameReader/releases/download/the-long-dark/the-long-dark.zip)
+[the-long-dark.zip](https://github.com/dregov77/GameReader/releases/download/the-long-dark/the-long-dark.zip)

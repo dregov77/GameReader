@@ -19,6 +19,24 @@
       "has_preset": true,
       "has_plugin": false,
       "cover_url": "https://github.com/dregov77/GameReader/blob/main/The%20Long%20Dark/cover.jpg?raw=true"
-    }
+    },
+    {
+      "id": "a893a6b0-c68f-4c8e-8feb-e2cbc3c036e7",
+      "name": "Call of Juarez Gunslinger",
+      "version": "1.0.1",
+      "download_url": "https://github.com/dregov77/GameReader/releases/download/call-of-juarez-gunslinger/call-of-juarez-gunslinger-1.0.1.zip",
+      "file_size_bytes": 17027474,
+      "checksum": "7f0d5c406973400d6527f09027a7a6cc23068fb9ee91c8f72cfe1a864f396702",
+      "description": "Lektor do gry Call of Juarez Gunslinger\nWersja paczki: 1.0.1\nPrzeznaczony dla Gamereader 2.1.1\nSilnik syntezy mowy: Matcha-TTS (licencja MIT)\nModel głosowy: Matcha-TTS-PL-Edge-v2\nAutor modelu: Machinekind. Licencja modelu: CC BY-SA 4.0\nPaczka przygotowana przez Dregov77\nZawiera poprawki wymowy, akcentowania oraz normalizacji tekstu na potrzeby syntezy mowy.\nData wydania paczki 23-12-2026",
+      "published_at": "23-12-2026",
+      "min_app_version": "2.1.1",
+      "tts_engine": "Matcha-TTS",
+      "author": "Dregov77",
+      "locale": "pl-PL",
+      "tts_voice": "Matcha-TTS-PL-Edge-v2",
+      "has_preset": true,
+      "has_plugin": false,
+      "cover_url": "https://github.com/dregov77/GameReader/blob/main/Call%20of%20Juarez%20Gunslinger/cover.jpg?raw=true"
+    }	
   ]
 }

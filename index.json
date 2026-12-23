@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-23T16:00:14.721Z",
+  "generated_at": "2026-12-23T20:06:18Z",
   "voice_packs": [
     {
       "id": "9ca15950-0030-4909-8b7f-dbe6f144a45f",
@@ -10,7 +10,7 @@
       "file_size_bytes": 81019799,
       "checksum": "658c9996cf670c3e5f33e150137a9c826beb4a2b5319bb5a15fa5a9aafe794a4",
       "description": "Polski Lektor do gry The Long Dark.\nWersja paczki: 1.0.1\nPrzeznaczony dla Gamereader 2.1.1\nSilnik syntezy mowy: Matcha-TTS (licencja MIT)\nModel głosowy: Matcha-TTS-PL-Edge-v2\nAutor modelu: Machinekind. Licencja modelu: CC BY-SA 4.0\nPaczka przygotowana przez Dregov77.\nZawiera poprawki wymowy, akcentowania oraz normalizacji tekstu na potrzeby syntezy mowy.\nData wydania paczki 23-12-2026",
-      "published_at": "23-12-2026",
+      "published_at": "2026-12-23T20:05:52Z",
       "min_app_version": "2.1.1",
       "tts_engine": "Matcha-TTS",
       "author": "Dregov77",
@@ -28,7 +28,7 @@
       "file_size_bytes": 17027474,
       "checksum": "7f0d5c406973400d6527f09027a7a6cc23068fb9ee91c8f72cfe1a864f396702",
       "description": "Lektor do gry Call of Juarez Gunslinger\nWersja paczki: 1.0.1\nPrzeznaczony dla Gamereader 2.1.1\nSilnik syntezy mowy: Matcha-TTS (licencja MIT)\nModel głosowy: Matcha-TTS-PL-Edge-v2\nAutor modelu: Machinekind. Licencja modelu: CC BY-SA 4.0\nPaczka przygotowana przez Dregov77\nZawiera poprawki wymowy, akcentowania oraz normalizacji tekstu na potrzeby syntezy mowy.\nData wydania paczki 23-12-2026",
-      "published_at": "23-12-2026",
+      "published_at": "2026-12-23T20:05:49Z",
       "min_app_version": "2.1.1",
       "tts_engine": "Matcha-TTS",
       "author": "Dregov77",
@@ -46,7 +46,7 @@
       "file_size_bytes": 53472890,
       "checksum": "485f9d06b8b4875970e6c2f95f9cdd73b1f265d69c22e735c9b513019593c1ca",
       "description": "Nowy Polski lektor do gry SWAT Commander w nowej wersji 1.1.1\nPrzeznaczony dla Gamereader 2.1.1\nWykorzystany Silnik syntezy mowy: Matcha-TTS (licencja MIT)\nModel głosowy: Matcha-TTS-PL-Edge-v2.\nAutor modelu: Machinekind. Licencja modelu: CC BY-SA 4.0\nPaczka przygotowana przez Dregov77. \nZawiera poprawki wymowy, akcentowania oraz normalizacji tekstu na potrzeby syntezy mowy.\nData wydania: 23-12-2026",
-      "published_at": "23-12-2026",
+      "published_at": "2026-12-23T20:05:37Z",
       "min_app_version": "2.1.1",
       "tts_engine": "Matcha-TTS",
       "author": "Dregov77",
@@ -64,7 +64,7 @@
       "file_size_bytes": 128445958,
       "checksum": "92bfe2a70f74cc8b4522d4a34e4efa2dabd47bff541cae6fd7b3eae7d47b676d",
       "description": "Polski Lektor do gry Ready Or Not.\nWersja paczki: 1.1.1\nPrzeznaczony dla Gamereader 2.1.1\nSilnik syntezy mowy: Matcha-TTS (licencja MIT)\nModel głosowy: Matcha-TTS-PL-Edge-v2\nAutor modelu: Machinekind. Licencja modelu: CC BY-SA 4.0\nPaczka przygotowana przez Dregov77.\nZawiera poprawki wymowy, akcentowania oraz normalizacji tekstu na potrzeby syntezy mowy.\nData wydania paczki 23-12-2026\nOpis ustawień w grze:\nWłączenie polskich napisów\nRozmiar napisów - normalnego rozmiaru\nPrzezroczystość napisów w tle  - 100%\nPrędkość przewijania napisów - 100%",
-      "published_at": "23-12-2026",
+      "published_at": "2026-12-23T20:05:46Z",
       "min_app_version": "2.1.1",
       "tts_engine": "Matcha-TTS",
       "author": "Dregov77",

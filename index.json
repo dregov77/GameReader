@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-23T15:27:35.424Z",
+  "generated_at": "2026-12-23T16:00:14.721Z",
   "voice_packs": [
     {
       "id": "9ca15950-0030-4909-8b7f-dbe6f144a45f",
@@ -55,6 +55,24 @@
       "has_preset": true,
       "has_plugin": false,
       "cover_url": "https://github.com/dregov77/GameReader/blob/main/SWAT%20Commander/cover.jpg?raw=true"
+    },
+    {
+      "id": "263a308f-8cf0-422f-bcee-d058eb31a274",
+      "name": "Ready Or Not",
+      "version": "1.1.1",
+      "download_url": "https://github.com/dregov77/GameReader/releases/download/ready-or-not/ready-or-not-1.1.1.zip",
+      "file_size_bytes": 128445958,
+      "checksum": "92bfe2a70f74cc8b4522d4a34e4efa2dabd47bff541cae6fd7b3eae7d47b676d",
+      "description": "Polski Lektor do gry Ready Or Not.\nWersja paczki: 1.1.1\nPrzeznaczony dla Gamereader 2.1.1\nSilnik syntezy mowy: Matcha-TTS (licencja MIT)\nModel głosowy: Matcha-TTS-PL-Edge-v2\nAutor modelu: Machinekind. Licencja modelu: CC BY-SA 4.0\nPaczka przygotowana przez Dregov77.\nZawiera poprawki wymowy, akcentowania oraz normalizacji tekstu na potrzeby syntezy mowy.\nData wydania paczki 23-12-2026\nOpis ustawień w grze:\nWłączenie polskich napisów\nRozmiar napisów - normalnego rozmiaru\nPrzezroczystość napisów w tle  - 100%\nPrędkość przewijania napisów - 100%",
+      "published_at": "23-12-2026",
+      "min_app_version": "2.1.1",
+      "tts_engine": "Matcha-TTS",
+      "author": "Dregov77",
+      "locale": "pl-PL",
+      "tts_voice": "Matcha-TTS-PL-Edge-v2",
+      "has_preset": true,
+      "has_plugin": false,
+      "cover_url": "https://github.com/dregov77/GameReader/blob/main/Ready%20Or%20Not/cover.jpg?raw=true"
     }
   ]
 }

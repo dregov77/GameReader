@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-23T13:18:42.042Z",
+  "generated_at": "2026-12-23T15:27:35.424Z",
   "voice_packs": [
     {
       "id": "9ca15950-0030-4909-8b7f-dbe6f144a45f",
@@ -37,6 +37,24 @@
       "has_preset": true,
       "has_plugin": false,
       "cover_url": "https://github.com/dregov77/GameReader/blob/main/Call%20of%20Juarez%20Gunslinger/cover.jpg?raw=true"
-    }	
+    },
+    {
+      "id": "67b77108-4151-4a19-9e5e-ab458ce5cd75",
+      "name": "SWAT Commander",
+      "version": "1.1.1",
+      "download_url": "https://github.com/dregov77/GameReader/releases/download/swat-commander/swat-commander-1.1.1.zip",
+      "file_size_bytes": 53472890,
+      "checksum": "485f9d06b8b4875970e6c2f95f9cdd73b1f265d69c22e735c9b513019593c1ca",
+      "description": "Nowy Polski lektor do gry SWAT Commander w nowej wersji 1.1.1\nPrzeznaczony dla Gamereader 2.1.1\nWykorzystany Silnik syntezy mowy: Matcha-TTS (licencja MIT)\nModel głosowy: Matcha-TTS-PL-Edge-v2.\nAutor modelu: Machinekind. Licencja modelu: CC BY-SA 4.0\nPaczka przygotowana przez Dregov77. \nZawiera poprawki wymowy, akcentowania oraz normalizacji tekstu na potrzeby syntezy mowy.\nData wydania: 23-12-2026",
+      "published_at": "23-12-2026",
+      "min_app_version": "2.1.1",
+      "tts_engine": "Matcha-TTS",
+      "author": "Dregov77",
+      "locale": "pl-PL",
+      "tts_voice": "Matcha-TTS-PL-Edge-v2",
+      "has_preset": true,
+      "has_plugin": false,
+      "cover_url": "https://github.com/dregov77/GameReader/blob/main/SWAT%20Commander/cover.jpg?raw=true"
+    }
   ]
 }

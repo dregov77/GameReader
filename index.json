@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-23T20:06:18Z",
+  "generated_at": "2026-12-24T10:01:58Z",
   "voice_packs": [
     {
       "id": "9ca15950-0030-4909-8b7f-dbe6f144a45f",
@@ -10,7 +10,7 @@
       "file_size_bytes": 81019799,
       "checksum": "658c9996cf670c3e5f33e150137a9c826beb4a2b5319bb5a15fa5a9aafe794a4",
       "description": "Polski Lektor do gry The Long Dark.\nWersja paczki: 1.0.1\nPrzeznaczony dla Gamereader 2.1.1\nSilnik syntezy mowy: Matcha-TTS (licencja MIT)\nModel głosowy: Matcha-TTS-PL-Edge-v2\nAutor modelu: Machinekind. Licencja modelu: CC BY-SA 4.0\nPaczka przygotowana przez Dregov77.\nZawiera poprawki wymowy, akcentowania oraz normalizacji tekstu na potrzeby syntezy mowy.\nData wydania paczki 23-12-2026",
-      "published_at": "2026-12-23T20:05:52Z",
+      "published_at": "2026-12-23T00:00:00Z",
       "min_app_version": "2.1.1",
       "tts_engine": "Matcha-TTS",
       "author": "Dregov77",
@@ -28,7 +28,7 @@
       "file_size_bytes": 17027474,
       "checksum": "7f0d5c406973400d6527f09027a7a6cc23068fb9ee91c8f72cfe1a864f396702",
       "description": "Lektor do gry Call of Juarez Gunslinger\nWersja paczki: 1.0.1\nPrzeznaczony dla Gamereader 2.1.1\nSilnik syntezy mowy: Matcha-TTS (licencja MIT)\nModel głosowy: Matcha-TTS-PL-Edge-v2\nAutor modelu: Machinekind. Licencja modelu: CC BY-SA 4.0\nPaczka przygotowana przez Dregov77\nZawiera poprawki wymowy, akcentowania oraz normalizacji tekstu na potrzeby syntezy mowy.\nData wydania paczki 23-12-2026",
-      "published_at": "2026-12-23T20:05:49Z",
+      "published_at": "2026-12-23T00:00:00Z",
       "min_app_version": "2.1.1",
       "tts_engine": "Matcha-TTS",
       "author": "Dregov77",
@@ -46,7 +46,7 @@
       "file_size_bytes": 53472890,
       "checksum": "485f9d06b8b4875970e6c2f95f9cdd73b1f265d69c22e735c9b513019593c1ca",
       "description": "Nowy Polski lektor do gry SWAT Commander w nowej wersji 1.1.1\nPrzeznaczony dla Gamereader 2.1.1\nWykorzystany Silnik syntezy mowy: Matcha-TTS (licencja MIT)\nModel głosowy: Matcha-TTS-PL-Edge-v2.\nAutor modelu: Machinekind. Licencja modelu: CC BY-SA 4.0\nPaczka przygotowana przez Dregov77. \nZawiera poprawki wymowy, akcentowania oraz normalizacji tekstu na potrzeby syntezy mowy.\nData wydania: 23-12-2026",
-      "published_at": "2026-12-23T20:05:37Z",
+      "published_at": "2026-12-23T00:00:00Z",
       "min_app_version": "2.1.1",
       "tts_engine": "Matcha-TTS",
       "author": "Dregov77",
@@ -64,7 +64,7 @@
       "file_size_bytes": 128445958,
       "checksum": "92bfe2a70f74cc8b4522d4a34e4efa2dabd47bff541cae6fd7b3eae7d47b676d",
       "description": "Polski Lektor do gry Ready Or Not.\nWersja paczki: 1.1.1\nPrzeznaczony dla Gamereader 2.1.1\nSilnik syntezy mowy: Matcha-TTS (licencja MIT)\nModel głosowy: Matcha-TTS-PL-Edge-v2\nAutor modelu: Machinekind. Licencja modelu: CC BY-SA 4.0\nPaczka przygotowana przez Dregov77.\nZawiera poprawki wymowy, akcentowania oraz normalizacji tekstu na potrzeby syntezy mowy.\nData wydania paczki 23-12-2026\nOpis ustawień w grze:\nWłączenie polskich napisów\nRozmiar napisów - normalnego rozmiaru\nPrzezroczystość napisów w tle  - 100%\nPrędkość przewijania napisów - 100%",
-      "published_at": "2026-12-23T20:05:46Z",
+      "published_at": "2026-12-23T00:00:00Z",
       "min_app_version": "2.1.1",
       "tts_engine": "Matcha-TTS",
       "author": "Dregov77",
@@ -73,6 +73,31 @@
       "has_preset": true,
       "has_plugin": false,
       "cover_url": "https://github.com/dregov77/GameReader/blob/main/Ready%20Or%20Not/cover.jpg?raw=true"
+    },
+    {
+      "id": "d2559fe9-9d90-480a-9e22-c9e4721685b8",
+      "name": "Kona II: Brume",
+      "version": "1.0.0",
+      "download_url": "https://github.com/dregov77/GameReader/releases/download/kona-2-brume/kona-2-brume-1.0.0.zip",
+      "file_size_bytes": 28664306,
+      "checksum": "b2c68ded368318558617512906c2cb2d039ac8b91b9853b615e79b75b20bf818",
+      "description": "Polski Lektor do gry Kona 2. Wersja paczki: 1.0.0 \nPrzeznaczony dla Gamereader 2.1.1 \nSilnik syntezy mowy: Matcha-TTS (licencja MIT) Model głosowy: Matcha-TTS-PL-Edge-v2 \nAutor modelu: Machinekind. Licencja modelu: CC BY-SA 4.0 \nPaczka przygotowana przez Dregov77. \nZawiera poprawki wymowy, akcentowania oraz normalizacji tekstu na potrzeby syntezy mowy. Data wydania paczki 24-12-2026",
+      "published_at": "2026-12-24T00:00:00Z",
+      "min_app_version": "2.1.1",
+      "tts_engine": "Matcha-TTS",
+      "author": "Dregov77",
+      "locale": "pl-PL",
+      "tts_voice": "Matcha-TTS-PL-Edge-v2",
+      "has_preset": true,
+      "has_plugin": false,
+      "cover_url": "https://github.com/dregov77/GameReader/blob/main/Kona%20II%20Brume/cover.jpg?raw=true",
+      "requirements": [
+        {
+          "name": "Spolszczenie do Kona II: Brume",
+          "description": "KONA II: BRUME – SPOLSZCZENIE 1.0\nSpolszczenie wykonane przez dregov77\n\nINSTALACJA\n\nRozpakuj całe archiwum do oddzielnego katalogu.\nZamknij grę.\nUruchom Kona2_PL_Installer_1.0.exe Instalator zostanie uruchomiony.\nWskaż główny katalog gry (lub folder Kona 2_Data).\nKliknij Zainstaluj spolszczenie, a następnie uruchom grę.\nWersja 1.0 dodaje polski jako drugi język tekstów i ustawia go\nautomatycznie jako aktywny dla bieżącego użytkownika Windows.\nAngielski pozostaje pierwszy, wszystkie pozostałe języki są dostępne.\nJęzyk narracji oraz pozostałe ustawienia gry nie są zmieniane.\nUwzględniono polskie znaki w czcionkach menu, tytułów i napisów.\n\nZGODNOŚĆ\nGdy wykryta zostanie inna wersja gry lub rozpoznane zmienione zasoby,\ninstalator wyświetli ostrzeżenie i umożliwi kontynuację. Jeśli struktury\nplików nie da się bezpiecznie rozpoznać, nie zostaną zmienione.\nJeżeli nie uda się odczytać ustawień języka, instalator zapyta, czy\nkontynuować z możliwością ręcznego wyboru języka.\n\nCOFNIĘCIE INSTALACJI\nW folderze danych gry powstanie Kona2_PL_kopia_zapasowa_1.0.\nPrzycisk Cofnij instalację przywraca zawartość plików sprzed instalacji\nwersji 1.0 i zapisane poprzednie ustawienie języka. Jeśli wcześniej\nzainstalowano inną wersję spolszczenia, przywrócona zostanie właśnie ona.\nInstalator nie usuwa wcześniejszych kopii zapasowych ani zapisów gry.",
+          "url": "https://github.com/dregov77/Spolszczenia-Gier/releases/download/Kona-II/Kona_2_PL_Installer_1.0.zip"
+        }
+      ]
     }
   ]
 }

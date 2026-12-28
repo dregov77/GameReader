@@ -12,4 +12,4 @@ Data wydania 10.12.2026
 
 ## Pobieranie
 
-[ready-or-not.zip](https://github.com/dregov77/GameReader/releases/download/ready-or-not/ready-or-not.zip)
+[ready-or-not.zip](https://github.com/dregov77/GameReader/releases/download/ready-or-not/ready-or-not-1.1.1.zip)

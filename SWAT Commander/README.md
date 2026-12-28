@@ -12,4 +12,4 @@ Data wydania paczki 08-12-2026
 
 ## Pobieranie
 
-[swat-commander.zip](https://github.com/dregov77/GameReader/releases/download/swat-commander/swat-commander.zip)
+[swat-commander.zip](https://github.com/dregov77/GameReader/releases/download/swat-commander/swat-commander-1.1.1.zip)

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-24T10:01:58Z",
+  "generated_at": "2026-12-28T17:12:14Z",
   "voice_packs": [
     {
       "id": "9ca15950-0030-4909-8b7f-dbe6f144a45f",
@@ -98,6 +98,24 @@
           "url": "https://github.com/dregov77/Spolszczenia-Gier/releases/download/Kona-II/Kona_2_PL_Installer_1.0.zip"
         }
       ]
+    },
+    {
+      "id": "9e72cfab-44a3-403e-96a5-a465aed42204",
+      "name": "Murdered Soul Suspect",
+      "version": "1.0.0",
+      "download_url": "https://github.com/dregov77/GameReader/releases/download/murdered-soul-suspect/murdered-soul-suspect-1.0.0.zip",
+      "file_size_bytes": 38551348,
+      "checksum": "63712f7f5e10be125b3a67b881a1d280b6aebb349c84e1e731404de3e727075a",
+      "description": "Polski Lektor do gry Murdered Soul Suspect. Wersja paczki 1.0.0 \nPrzeznaczony dla Gamereader 2.1.1 \nSilnik syntezy mowy Matcha-TTS (licencja MIT) Model głosowy Matcha-TTS-PL-Edge-v2, Machinekind. Licencja modelu CC BY-SA 4.0\nAutor paczki Dregov77. \nZawiera poprawki wymowy, akcentowania oraz normalizacji tekstu na potrzeby syntezy mowy.\nData wydania paczki 28-12-2026",
+      "published_at": "2026-12-28T00:00:00Z",
+      "min_app_version": "2.1.1",
+      "tts_engine": "Matcha-TTS",
+      "author": "Dregov77",
+      "locale": "pl-PL",
+      "tts_voice": "Matcha-TTS-PL-Edge-v2",
+      "has_preset": true,
+      "has_plugin": false,
+      "cover_url": "https://github.com/dregov77/GameReader/blob/main/Murdered:%20Soul%20Suspect/cover.jpg?raw=true"
     }
   ]
 }

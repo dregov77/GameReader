@@ -5,7 +5,7 @@ Wersja paczki: 1.0.0
 Przeznaczony dla Gamereader 2.0.0
 Silnik syntezy mowy: Matcha-TTS (licencja MIT)
 Model głosowy: Matcha-TTS-PL-Edge-v2, Machinekind. Licencja modelu: CC BY-SA 4.0
-Paczka przygotowana przez Dregov77.
+Autor paczki Dregov77.
 Zawiera poprawki wymowy, akcentowania oraz normalizacji tekstu na potrzeby syntezy mowy.
 Data wydania paczki 28-12-2026
 
